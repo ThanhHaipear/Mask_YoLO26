@@ -26,4 +26,4 @@ A real-time face mask compliance detection project using a custom-trained YOLO m
 Install dependencies with:
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements.txt"# Mask_YoLO26" 
