@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Generated outputs
+outputs/
+mask_output.mp4
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
